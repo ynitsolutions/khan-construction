@@ -1,0 +1,54 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8C547"/>
+      <stop offset="100%" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge -->
+  <rect x="3.5" y="3.5" width="93" height="93" rx="20" fill="#0A1931" stroke="#C9A227" stroke-width="2.6"/>
+
+  <!-- Ground line -->
+  <line x1="14" y1="78" x2="86" y2="78" stroke="#C9A227" stroke-width="1.6" opacity="0.45"/>
+
+  <!-- Buildings -->
+  <rect x="16" y="52" width="13" height="26" fill="url(#goldGrad)" opacity="0.92"/>
+  <rect x="31" y="40" width="15" height="38" fill="url(#goldGrad)"/>
+  <!-- center tower with pitched roof -->
+  <rect x="48" y="40" width="17" height="38" fill="url(#goldGrad)"/>
+  <path d="M46.5 40 L56.5 21 L66.5 40 Z" fill="url(#goldGrad)"/>
+  <rect x="67" y="46" width="14" height="32" fill="url(#goldGrad)" opacity="0.92"/>
+
+  <!-- windows -->
+  <g fill="#0A1931">
+    <rect x="19" y="58" width="3" height="3"/>
+    <rect x="24" y="58" width="3" height="3"/>
+    <rect x="19" y="66" width="3" height="3"/>
+    <rect x="24" y="66" width="3" height="3"/>
+
+    <rect x="34.5" y="46" width="3" height="3"/>
+    <rect x="40" y="46" width="3" height="3"/>
+    <rect x="34.5" y="54" width="3" height="3"/>
+    <rect x="40" y="54" width="3" height="3"/>
+    <rect x="34.5" y="62" width="3" height="3"/>
+    <rect x="40" y="62" width="3" height="3"/>
+
+    <rect x="52" y="46" width="3.4" height="3.4"/>
+    <rect x="58" y="46" width="3.4" height="3.4"/>
+    <rect x="52" y="54" width="3.4" height="3.4"/>
+    <rect x="58" y="54" width="3.4" height="3.4"/>
+    <rect x="52" y="62" width="3.4" height="3.4"/>
+    <rect x="58" y="62" width="3.4" height="3.4"/>
+
+    <rect x="70.5" y="52" width="3" height="3"/>
+    <rect x="76" y="52" width="3" height="3"/>
+    <rect x="70.5" y="60" width="3" height="3"/>
+    <rect x="76" y="60" width="3" height="3"/>
+    <rect x="70.5" y="68" width="3" height="3"/>
+    <rect x="76" y="68" width="3" height="3"/>
+  </g>
+
+  <!-- roof apex window/dormer accent -->
+  <rect x="54.3" y="30" width="4.4" height="4.4" fill="#0A1931"/>
+</svg>

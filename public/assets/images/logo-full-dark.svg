@@ -1,0 +1,61 @@
+<svg viewBox="6 16 715 228" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8C547"/>
+      <stop offset="100%" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ICON -->
+  <g transform="translate(20,30)">
+    <rect x="3.5" y="3.5" width="193" height="193" rx="40" fill="#0A1931" stroke="#C9A227" stroke-width="5"/>
+    <line x1="29" y1="162" x2="171" y2="162" stroke="#C9A227" stroke-width="3.2" opacity="0.45"/>
+
+    <rect x="33" y="108" width="27" height="54" fill="url(#goldGrad)" opacity="0.92"/>
+    <rect x="64" y="83" width="31" height="79" fill="url(#goldGrad)"/>
+    <rect x="99" y="83" width="35" height="79" fill="url(#goldGrad)"/>
+    <path d="M96 83 L117 44 L138 83 Z" fill="url(#goldGrad)"/>
+    <rect x="139" y="96" width="29" height="66" fill="url(#goldGrad)" opacity="0.92"/>
+
+    <g fill="#0A1931">
+      <rect x="39" y="120" width="6.2" height="6.2"/>
+      <rect x="50" y="120" width="6.2" height="6.2"/>
+      <rect x="39" y="136" width="6.2" height="6.2"/>
+      <rect x="50" y="136" width="6.2" height="6.2"/>
+
+      <rect x="71.5" y="96" width="6.2" height="6.2"/>
+      <rect x="83" y="96" width="6.2" height="6.2"/>
+      <rect x="71.5" y="112" width="6.2" height="6.2"/>
+      <rect x="83" y="112" width="6.2" height="6.2"/>
+      <rect x="71.5" y="128" width="6.2" height="6.2"/>
+      <rect x="83" y="128" width="6.2" height="6.2"/>
+
+      <rect x="107" y="96" width="7" height="7"/>
+      <rect x="119" y="96" width="7" height="7"/>
+      <rect x="107" y="112" width="7" height="7"/>
+      <rect x="119" y="112" width="7" height="7"/>
+      <rect x="107" y="128" width="7" height="7"/>
+      <rect x="119" y="128" width="7" height="7"/>
+
+      <rect x="145" y="108" width="6.2" height="6.2"/>
+      <rect x="156" y="108" width="6.2" height="6.2"/>
+      <rect x="145" y="124" width="6.2" height="6.2"/>
+      <rect x="156" y="124" width="6.2" height="6.2"/>
+      <rect x="145" y="140" width="6.2" height="6.2"/>
+      <rect x="156" y="140" width="6.2" height="6.2"/>
+    </g>
+
+    <rect x="112.8" y="62" width="9" height="9" fill="#0A1931"/>
+  </g>
+
+  <!-- WORDMARK -->
+  <g transform="translate(248,0)">
+    <text x="0" y="118" font-family="DejaVu Sans Condensed, Arial Narrow, sans-serif" font-weight="bold"
+          font-size="92" letter-spacing="4" fill="#FFFFFF">KHAN</text>
+    <text x="0" y="168" font-family="DejaVu Sans Condensed, Arial Narrow, sans-serif" font-weight="bold"
+          font-size="44" letter-spacing="10" fill="#C9A227">CONSTRUCTION</text>
+    <rect x="3" y="186" width="430" height="3" fill="#C9A227" opacity="0.55"/>
+    <text x="3" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal"
+          font-size="22" letter-spacing="1.5" fill="#C9CDD6">YOUR DREAM, OUR RESPONSIBILITY</text>
+  </g>
+</svg>
